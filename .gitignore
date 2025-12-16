@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# Flask / instance config (nếu có)
+instance/
+*.db
+*.sqlite3
+
+# Logs & temp files
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.bak
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.iml
+
+# Migrations: chỉ ignore file cache, vẫn commit code migration
+migrations/__pycache__/
+migrations/*.pyc
+migrations/versions/__pycache__/
